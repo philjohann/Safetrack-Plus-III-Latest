@@ -1,0 +1,19 @@
+project_id = "vkkrzmdfrhrdrgxtopoe"
+
+[functions.create-payment]
+verify_jwt = true
+
+[functions.payment-webhook]
+verify_jwt = false
+
+[functions.update-tracker-location]
+verify_jwt = false
+
+[functions.validate-device-token]
+verify_jwt = false
+
+[functions.check-device-fingerprint]
+verify_jwt = false
+
+[functions.send-referral-bonus-email]
+verify_jwt = true

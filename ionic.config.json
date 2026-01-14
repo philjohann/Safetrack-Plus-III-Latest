@@ -1,0 +1,7 @@
+{
+  "name": "SafeTrack Plus",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue"
+}

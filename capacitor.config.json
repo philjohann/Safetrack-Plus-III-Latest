@@ -1,0 +1,6 @@
+{
+  "appId": "com.safetrack.plus",
+  "appName": "SafeTrack Plus",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

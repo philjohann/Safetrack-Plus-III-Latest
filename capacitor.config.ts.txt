@@ -1,0 +1,10 @@
+import { CapacitorConfig } from '@capacitor/cli';
+
+const config: CapacitorConfig = {
+  appId: 'com.safetrack.plus',
+  appName: 'SafeTrack Plus',
+  webDir: 'www',
+  bundledWebRuntime: false
+};
+
+export default config;

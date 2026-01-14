@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>SafeTrack Plus</title>
+  </head>
+  <body>
+    <h1>SafeTrack Plus</h1>
+  </body>
+</html>
