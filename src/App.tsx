@@ -47,30 +47,15 @@ const App = () => {
   return (
   <QueryClientProvider client={queryClient}>
     <TooltipProvider>
-      <AuthProvider>
-        <Toaster />
-        <Sonner />
-        <BrowserRouter>
-          <Routes>
-            <Route path="/" element={<Index />} />
-            <Route path="/dashboard" element={<Dashboard />} />
-            <Route path="/pricing" element={<Pricing />} />
-            <Route path="/about" element={<About />} />
-            <Route path="/login" element={<Login />} />
-            <Route path="/signup" element={<Signup />} />
-            <Route path="/install-tracker" element={<InstallTracker />} />
-            <Route path="/legal" element={<Legal />} />
-            <Route path="/faq" element={<FAQ />} />
-            <Route path="/admin" element={<Admin />} />
-            <Route path="/gps-tracking" element={<GPSTracking />} />
-            {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
-            <Route path="*" element={<NotFound />} />
-          </Routes>
-          <ContactButtons />
-        </BrowserRouter>
-      </AuthProvider>
-    </TooltipProvider>
-  </QueryClientProvider>
-);
+   
+import React from 'react';
+
+const App: React.FC = () => {
+  return (
+    <div>
+      SafeTrack Plus App Loaded
+    </div>
+  );
+};
 
 export default App;
